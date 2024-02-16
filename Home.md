@@ -1,4 +1,4 @@
 Welcome to the gaia wiki!
 
 - [NAT iterative process](#)
-- [LLM choice](#)
+- [LLM alternatives](#)
