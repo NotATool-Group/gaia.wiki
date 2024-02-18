@@ -19,5 +19,7 @@ VAT:
 
 Feb 2024: Gemini API and Google AI Studio are **not** available in either Italy or Switzerland, and generally western world countries.
 
+Use Gemini Pro in Google Cloud [Vertex AI](https://cloud.google.com/vertex-ai?hl=en#build-with-gemini) instead.
+
 
 ### 1.5
