@@ -17,4 +17,7 @@ VAT:
 
 [Reference](https://ai.google.dev/docs)
 
+Feb 2024: Gemini API and Google AI Studio are **not** available in either Italy or Switzerland, and generally western world countries.
+
+
 ### 1.5
